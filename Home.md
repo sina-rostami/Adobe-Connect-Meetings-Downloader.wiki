@@ -6,7 +6,9 @@
 
 ### براساس سیستم عامل مورد استفاده خود یکی از گزینه های زیر را انتخاب کنید:
 
-+ **[ویــــنــــدوز (Windows)](https://github.com/sina-rostami/Adobe-Connect-Based-Meetings/wiki/%D9%86%D8%B5%D8%A8--%D9%86%D8%B3%D8%AE%D9%87-%D8%AA%D8%AD%D8%AA-%DA%A9%D9%86%D8%B3%D9%88%D9%84-%D8%B1%D9%88%DB%8C-%D9%88%DB%8C%D9%86%D8%AF%D9%88%D8%B2)**
++ [ویــــنــــدوز (Windows)](https://github.com/sina-rostami/Adobe-Connect-Based-Meetings/wiki/%D9%86%D8%B5%D8%A8--%D9%86%D8%B3%D8%AE%D9%87-%D8%AA%D8%AD%D8%AA-%DA%A9%D9%86%D8%B3%D9%88%D9%84-%D8%B1%D9%88%DB%8C-%D9%88%DB%8C%D9%86%D8%AF%D9%88%D8%B2)
+
++ [لینوکس و مک (Unix Based Systems)](https://github.com/sina-rostami/Adobe-Connect-Based-Meetings/wiki/%D9%86%D8%B5%D8%A8--%D9%86%D8%B3%D8%AE%D9%87-%D8%AA%D8%AD%D8%AA-%DA%A9%D9%86%D8%B3%D9%88%D9%84-%D8%B1%D9%88%DB%8C-%D9%85%DA%A9-%D9%88-%D9%84%DB%8C%D9%86%D9%88%DA%A9%D8%B3)
 
 
 
