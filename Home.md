@@ -1,5 +1,3 @@
-[English Documentation](https://github.com/sina-rostami/Adobe-Connect-Based-Meetings/wiki/English-Doc)
-
 <div dir="rtl">
 
 ### براساس سیستم عامل مورد استفاده خود یکی از گزینه های زیر را انتخاب کنید:
